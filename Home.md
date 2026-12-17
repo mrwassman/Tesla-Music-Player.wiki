@@ -3,10 +3,10 @@ Welcome to the Tesla-Music-Player wiki!
 Notable Features
 Dual-Layout Design (Tesla & Mobile)
 Landscape Touchscreen UI (index.html): Built for Tesla in-car browsers and tablets, featuring a 2/3 Now Playing + 1/3 Up Next Queue split with independent scrolling on each pane. Switching to any browse tab expands the library to 100% full width and hides the queue until you return to Now Playing.
-<img width="1565" height="848" alt="image" src="https://github.com/user-attachments/assets/9c411fab-10a0-4a17-a16d-6c636af3445f" />
-
+<img width="1565" height="848" alt="image" src="https://github.com/user-attachments/assets/8483f575-e6c7-4762-b3fa-6e4216b8218e" />
 
 Portrait Mobile PWA (mobile.html): Built for one-handed phone use with a fixed bottom navigation bar (Now Playing, Browse, and Queue with a live track-count badge), iOS/Android safe-area padding, a persistent mini-player across Browse/Queue views, and full-screen home-screen installation via manifest-mobile.json and icon.svg. Horizontal swipe supported for switching between buttons.
+<img width="517" height="879" alt="image" src="https://github.com/user-attachments/assets/96077ac1-8fe3-455d-9a58-0499b0ce27b4" />
 
 Zero-Dependency Static Deployment: Pure HTML, CSS, and JavaScript connecting directly to any Navidrome or Subsonic API (v1.16.1+) server. Server URL and credentials are configured in-app via the Server modal and stored locally in localStorage.
 
