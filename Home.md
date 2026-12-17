@@ -1,5 +1,9 @@
 Welcome to the Tesla-Music-Player wiki!
 
+The goal was to stream music to the Tesla screen and it ended up as a uniquely featured player for the Tesla, or any other browser, plus a light phone application. 
+
+My favorite thing about it is a queue that can be added too and shuffled without interruption. This includes podcasts, so when a podcast is played it is inserted into the queue, immediately played, and then music picks right back up after.
+
 Notable Features
 Dual-Layout Design (Tesla & Mobile)
 Landscape Touchscreen UI (index.html): Built for Tesla in-car browsers and tablets, featuring a 2/3 Now Playing + 1/3 Up Next Queue split with independent scrolling on each pane. Switching to any browse tab expands the library to 100% full width and hides the queue until you return to Now Playing.
